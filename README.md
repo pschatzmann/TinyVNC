@@ -4,7 +4,7 @@
 [![Build with CMake](https://img.shields.io/badge/Build-CMake-064F8C.svg?logo=cmake)](https://cmake.org/)
 [![License: Apache](https://img.shields.io/badge/License-Apache-yellow.svg)](https://opensource.org/licenses/Apache-2.0)
 
-A header-only VNC server and client for Arduino.
+A header-only __Virtual Network Computing__ (VNC) server and client for Arduino.
 
 The **[server](docs/server.md)** shows the user interface of your microcontroller in any VNC viewer and uses the viewer's mouse and keyboard as input, so you need no display. It works with all [TinyGPU](https://github.com/pschatzmann/TinyGPU) and [TinyMaterialDesign](https://github.com/pschatzmann/TinyMaterialDesign) sketches, but also [without TinyGPU](docs/other-graphics.md), e.g. with LVGL.
 
