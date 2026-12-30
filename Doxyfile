@@ -6,6 +6,7 @@ INPUT                  = src README.md docs
 FILE_PATTERNS          = *.h *.md
 RECURSIVE              = YES
 EXCLUDE                = docs/html
+IMAGE_PATH             = docs docs/images
 USE_MDFILE_AS_MAINPAGE = README.md
 JAVADOC_AUTOBRIEF      = YES
 BUILTIN_STL_SUPPORT    = YES
