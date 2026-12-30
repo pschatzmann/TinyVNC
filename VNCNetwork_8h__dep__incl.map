@@ -1,0 +1,9 @@
+<map id="src/TinyVNC/Common/VNCNetwork.h" name="src/TinyVNC/Common/VNCNetwork.h">
+<area shape="rect" id="Node000001" title="Connects TinyVNC with any Arduino network library that provides the usual Server and Client classes: ..." alt="" coords="84,5,247,50"/>
+<area shape="rect" id="Node000002" href="$LCDBoardVNC_8h.html" title=" " alt="" coords="5,98,152,143"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="133,63,101,100,97,96,136,59"/>
+<area shape="rect" id="Node000004" href="$TinyVNCServer_8h.html" title="Just the VNC server without TinyGPU: the pixels are provided by any other graphics library or by a ca..." alt="" coords="175,106,328,134"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="197,59,242,106,237,106,195,64"/>
+<area shape="rect" id="Node000003" href="$TinyVNC_8h.html" title="VNC (RFB protocol, RFC 6143) for Arduino, drawn with TinyGPU." alt="" coords="22,191,135,218"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="80,157,81,191,76,189,77,160"/>
+</map>

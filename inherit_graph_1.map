@@ -1,0 +1,15 @@
+<map id="Graphical Class Hierarchy" name="Graphical Class Hierarchy">
+<area shape="rect" id="Node000000" title=" " alt="" coords="5,254,117,282"/>
+<area shape="rect" id="Node000001" href="$structtinyvnc_1_1detail_1_1HasAccept_3_01T_00_01decltype_07void_07std_1_1declval_3_01T_01_6_01_4_07_08_8accept_07_08_08_08_4.html" title=" " alt="" coords="184,5,392,67"/>
+<area shape="poly" id="edge7_Node000000_Node000001" title=" " alt="" coords="68,239,81,202,101,159,128,115,163,77,185,63,182,68,166,81,132,118,106,161,86,204,73,240"/>
+<area shape="rect" id="Node000002" href="$structtinyvnc_1_1detail_1_1HasAvailableForWrite_3_01T_00_01decltype_07void_07std_1_1declval_3_01d5478a3ca7594d5636c02c25262e62e7.html" title=" " alt="" coords="165,92,412,170"/>
+<area shape="poly" id="edge8_Node000000_Node000002" title=" " alt="" coords="85,242,121,211,163,181,188,169,185,173,166,185,125,215,90,245"/>
+<area shape="rect" id="Node000003" href="$structtinyvnc_1_1detail_1_1HasFd_3_01T_00_01decltype_07void_07std_1_1declval_3_01T_01_6_01_4_07_08_8fd_07_08_08_08_4.html" title=" " alt="" coords="195,195,382,256"/>
+<area shape="poly" id="edge9_Node000000_Node000003" title=" " alt="" coords="131,253,196,241,193,245,133,257"/>
+<area shape="rect" id="Node000004" href="$structtinyvnc_1_1detail_1_1HasHasClient_3_01T_00_01decltype_07void_07std_1_1declval_3_01T_01_6_0ef99663745d193381d38e7ed804797d0.html" title=" " alt="" coords="178,280,399,342"/>
+<area shape="poly" id="edge10_Node000000_Node000004" title=" " alt="" coords="131,279,180,289,175,291,133,284"/>
+<area shape="rect" id="Node000005" href="$structtinyvnc_1_1detail_1_1HasNoDelay_3_01T_00_01decltype_07void_07std_1_1declval_3_01T_01_6_01_4618e0734f09ecceca4b516ba07a2e40.html" title=" " alt="" coords="183,366,394,445"/>
+<area shape="poly" id="edge11_Node000000_Node000005" title=" " alt="" coords="87,290,125,321,166,351,189,365,184,366,163,356,121,326,88,296"/>
+<area shape="rect" id="Node000006" href="$structtinyvnc_1_1detail_1_1HasStop_3_01T_00_01decltype_07void_07std_1_1declval_3_01T_01_6_01_4_07_08_8stop_07_08_08_08_4.html" title=" " alt="" coords="188,469,389,531"/>
+<area shape="poly" id="edge12_Node000000_Node000006" title=" " alt="" coords="71,294,86,331,106,374,133,417,166,454,190,472,185,472,163,458,128,420,101,377,81,334,70,299"/>
+</map>

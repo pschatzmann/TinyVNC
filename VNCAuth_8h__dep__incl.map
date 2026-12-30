@@ -1,0 +1,22 @@
+<map id="src/TinyVNC/Common/VNCAuth.h" name="src/TinyVNC/Common/VNCAuth.h">
+<area shape="rect" id="Node000001" title="The &quot;VNC Authentication&quot; challenge/response (RFC 6143, 7.2.2)." alt="" coords="65,5,228,50"/>
+<area shape="rect" id="Node000002" href="$VNCClient_8h.html" title="The client side of the RFB protocol: a VNC viewer." alt="" coords="49,283,191,328"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="108,63,57,118,33,153,14,192,8,213,14,234,37,261,67,282,62,284,33,265,9,237,3,213,9,190,28,151,53,115,109,58"/>
+<area shape="rect" id="Node000004" href="$VNCServer_8h.html" title="The server side of the RFB protocol." alt="" coords="291,98,437,143"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="212,54,314,96,309,99,213,59"/>
+<area shape="rect" id="Node000003" href="$TinyVNC_8h.html" title="VNC (RFB protocol, RFC 6143) for Arduino, drawn with TinyGPU." alt="" coords="148,376,260,404"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="154,336,193,375,188,375,151,341"/>
+<area shape="rect" id="Node000005" href="$MaterialDesignInput_8h.html" title="Keyboard and mouse wheel of the VNC viewer for TinyMaterialDesign." alt="" coords="23,191,206,235"/>
+<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="288,150,175,192,173,188,292,146"/>
+<area shape="rect" id="Node000006" href="$DisplayDriverVNC_8h.html" title=" " alt="" coords="229,191,384,235"/>
+<area shape="poly" id="edge5_Node000004_Node000006" title=" " alt="" coords="344,154,322,192,318,189,340,157"/>
+<area shape="rect" id="Node000007" href="$LCDBoardVNC_8h.html" title=" " alt="" coords="291,283,437,328"/>
+<area shape="poly" id="edge8_Node000004_Node000007" title=" " alt="" coords="385,154,398,190,402,213,398,236,390,261,379,285,375,281,385,259,393,235,396,213,393,191,383,159"/>
+<area shape="rect" id="Node000008" href="$TouchDriverVNC_8h.html" title=" " alt="" coords="459,191,605,235"/>
+<area shape="poly" id="edge9_Node000004_Node000008" title=" " alt="" coords="418,148,495,190,489,191,417,153"/>
+<area shape="rect" id="Node000009" href="$TinyVNCServer_8h.html" title="Just the VNC server without TinyGPU: the pixels are provided by any other graphics library or by a ca..." alt="" coords="628,199,782,227"/>
+<area shape="poly" id="edge11_Node000004_Node000009" title=" " alt="" coords="452,142,658,198,653,199,452,148"/>
+<area shape="poly" id="edge6_Node000006_Node000007" title=" " alt="" coords="329,246,353,284,348,283,327,251"/>
+<area shape="poly" id="edge7_Node000007_Node000003" title=" " alt="" coords="310,335,230,378,228,373,305,336"/>
+<area shape="poly" id="edge10_Node000008_Node000007" title=" " alt="" coords="481,242,405,285,403,281,476,244"/>
+</map>

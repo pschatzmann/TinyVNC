@@ -1,0 +1,13 @@
+<map id="src/TinyVNC/Server/VNCFrameBuffer.h" name="src/TinyVNC/Server/VNCFrameBuffer.h">
+<area shape="rect" id="Node000001" title=" " alt="" coords="154,5,300,50"/>
+<area shape="rect" id="Node000002" title=" " alt="" coords="5,98,76,126"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="179,53,85,94,83,89,177,48"/>
+<area shape="rect" id="Node000003" title=" " alt="" coords="99,98,168,126"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="205,49,162,90,159,85,200,51"/>
+<area shape="rect" id="Node000004" title=" " alt="" coords="192,98,262,126"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="229,48,229,84,225,81,225,52"/>
+<area shape="rect" id="Node000005" title=" " alt="" coords="287,98,349,126"/>
+<area shape="poly" id="edge4_Node000001_Node000005" title=" " alt="" coords="252,48,295,87,289,87,250,53"/>
+<area shape="rect" id="Node000006" title=" " alt="" coords="373,98,505,126"/>
+<area shape="poly" id="edge5_Node000001_Node000006" title=" " alt="" coords="284,48,394,92,389,92,283,53"/>
+</map>

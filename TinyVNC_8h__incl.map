@@ -1,0 +1,107 @@
+<map id="src/TinyVNC.h" name="src/TinyVNC.h">
+<area shape="rect" id="Node000001" title="VNC (RFB protocol, RFC 6143) for Arduino, drawn with TinyGPU." alt="" coords="1200,5,1312,33"/>
+<area shape="rect" id="Node000002" href="$TinyVNCConfig_8h.html" title="Compile time settings: define them before including TinyVNC.h (or as build flags) to change them." alt="" coords="1239,325,1369,353"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="1259,31,1284,201,1302,311,1297,308,1279,202,1256,35"/>
+<area shape="rect" id="Node000003" href="$VNCClient_8h.html" title="The client side of the RFB protocol: a VNC viewer." alt="" coords="926,249,1128,277"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="1246,32,1051,240,1048,236,1241,35"/>
+<area shape="rect" id="Node000021" href="$LCDBoardVNC_8h.html" title=" " alt="" coords="1590,81,1821,109"/>
+<area shape="poly" id="edge29_Node000001_Node000021" title=" " alt="" coords="1313,27,1613,78,1607,78,1313,32"/>
+<area shape="poly" id="edge28_Node000003_Node000002" title=" " alt="" coords="1077,275,1242,320,1237,321,1076,280"/>
+<area shape="rect" id="Node000004" title=" " alt="" coords="2732,401,2815,428"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="1128,264,1759,283,2111,300,2256,311,2367,322,2426,335,2485,350,2719,402,2714,402,2484,355,2425,340,2366,328,2256,316,2110,305,1759,288,1128,269"/>
+<area shape="rect" id="Node000005" title=" " alt="" coords="1500,476,1570,504"/>
+<area shape="poly" id="edge4_Node000003_Node000005" title=" " alt="" coords="923,270,858,278,790,289,733,305,712,315,698,327,693,339,698,351,722,373,754,392,793,408,838,421,940,440,1054,452,1282,462,1380,467,1456,474,1487,481,1481,480,1456,479,1379,472,1281,468,1054,457,940,446,837,427,792,413,752,397,719,378,694,354,688,339,694,323,709,311,731,300,789,284,857,273,928,269"/>
+<area shape="rect" id="Node000006" title=" " alt="" coords="1572,401,1642,428"/>
+<area shape="poly" id="edge5_Node000003_Node000006" title=" " alt="" coords="1016,276,1002,295,991,315,986,334,993,351,1004,358,1023,364,1081,375,1243,388,1510,398,1559,406,1554,406,1509,403,1243,393,1080,380,1021,369,1001,363,989,354,981,334,986,313,998,292,1012,279"/>
+<area shape="rect" id="Node000007" title=" " alt="" coords="1129,325,1215,353"/>
+<area shape="poly" id="edge6_Node000003_Node000007" title=" " alt="" coords="1053,275,1135,318,1130,317,1052,280"/>
+<area shape="rect" id="Node000008" title=" " alt="" coords="2369,401,2445,428"/>
+<area shape="poly" id="edge7_Node000003_Node000008" title=" " alt="" coords="1128,264,1821,286,2162,303,2276,313,2332,323,2352,335,2369,351,2395,388,2390,386,2365,355,2348,339,2330,327,2276,318,2162,309,1821,292,1128,270"/>
+<area shape="rect" id="Node000009" title=" " alt="" coords="1047,325,1105,353"/>
+<area shape="poly" id="edge8_Node000003_Node000009" title=" " alt="" coords="1037,275,1061,313,1056,311,1035,280"/>
+<area shape="rect" id="Node000010" title=" " alt="" coords="1666,401,1729,428"/>
+<area shape="poly" id="edge9_Node000003_Node000010" title=" " alt="" coords="1025,275,1023,315,1027,334,1037,351,1049,358,1071,365,1135,375,1318,387,1513,393,1654,401,1648,401,1513,398,1317,393,1134,381,1069,370,1047,363,1033,355,1022,336,1017,315,1022,279"/>
+<area shape="rect" id="Node000011" title=" " alt="" coords="544,325,633,353"/>
+<area shape="poly" id="edge10_Node000003_Node000011" title=" " alt="" coords="938,278,653,328,649,328,648,323,652,322,943,277"/>
+<area shape="rect" id="Node000012" title=" " alt="" coords="5,325,238,353"/>
+<area shape="poly" id="edge11_Node000003_Node000012" title=" " alt="" coords="925,274,253,327,253,322,926,269"/>
+<area shape="rect" id="Node000013" title=" " alt="" coords="262,325,469,353"/>
+<area shape="poly" id="edge12_Node000003_Node000013" title=" " alt="" coords="924,277,484,327,483,322,928,274"/>
+<area shape="rect" id="Node000014" href="$RFB_8h.html" title="Constants and basic types of the RFB protocol (RFC 6143)." alt="" coords="1316,401,1498,428"/>
+<area shape="poly" id="edge13_Node000003_Node000014" title=" " alt="" coords="923,268,789,277,648,292,590,304,548,317,535,325,528,333,527,341,533,351,547,360,570,369,642,383,739,394,852,401,1094,409,1303,414,1298,414,1094,415,852,407,738,399,641,388,569,374,544,365,529,355,522,343,523,331,531,321,545,313,588,298,647,287,788,272,929,267"/>
+<area shape="rect" id="Node000016" href="$VNCAuth_8h.html" title="The &quot;VNC Authentication&quot; challenge/response (RFC 6143, 7.2.2)." alt="" coords="708,325,922,353"/>
+<area shape="poly" id="edge16_Node000003_Node000016" title=" " alt="" coords="992,277,868,322,866,317,986,278"/>
+<area shape="rect" id="Node000017" href="$VNCConnection_8h.html" title="The network as seen by TinyVNC: small interfaces, so that the protocol does not depend on a network l..." alt="" coords="2061,325,2318,353"/>
+<area shape="poly" id="edge20_Node000003_Node000017" title=" " alt="" coords="1128,267,1525,288,2048,325,2043,325,1525,294,1128,272"/>
+<area shape="rect" id="Node000018" href="$VNCLogger_8h.html" title=" " alt="" coords="2836,325,3063,353"/>
+<area shape="poly" id="edge24_Node000003_Node000018" title=" " alt="" coords="1128,266,2622,322,2823,333,2818,333,2621,328,1128,271"/>
+<area shape="poly" id="edge15_Node000014_Node000005" title=" " alt="" coords="1430,426,1502,469,1497,468,1429,431"/>
+<area shape="rect" id="Node000015" title=" " alt="" coords="1370,476,1444,504"/>
+<area shape="poly" id="edge14_Node000014_Node000015" title=" " alt="" coords="1409,427,1409,462,1405,459,1405,431"/>
+<area shape="poly" id="edge18_Node000016_Node000005" title=" " alt="" coords="878,351,1487,478,1482,479,878,356"/>
+<area shape="poly" id="edge19_Node000016_Node000006" title=" " alt="" coords="922,348,940,350,1225,373,1510,398,1559,406,1554,406,1509,403,1225,378,940,355,923,354"/>
+<area shape="poly" id="edge17_Node000016_Node000015" title=" " alt="" coords="841,350,924,388,1029,426,1117,447,1207,463,1357,484,1352,484,1206,468,1116,452,1027,431,922,393,840,356"/>
+<area shape="poly" id="edge22_Node000017_Node000005" title=" " alt="" coords="2172,352,2102,394,2059,414,2013,431,1895,459,1776,477,1668,487,1585,491,1585,485,1668,481,1775,472,1894,454,2011,426,2057,409,2100,389,2167,354"/>
+<area shape="poly" id="edge23_Node000017_Node000008" title=" " alt="" coords="2229,351,2357,396,2351,395,2228,356"/>
+<area shape="poly" id="edge21_Node000017_Node000015" title=" " alt="" coords="2153,353,2096,376,2036,403,2015,418,1992,431,1918,453,1854,465,1797,471,1743,472,1631,470,1565,472,1488,479,1459,483,1459,478,1488,474,1565,467,1631,465,1743,466,1797,465,1854,460,1917,447,1990,426,2012,413,2034,398,2094,371,2148,354"/>
+<area shape="poly" id="edge25_Node000018_Node000004" title=" " alt="" coords="2921,353,2819,397,2818,392,2915,354"/>
+<area shape="rect" id="Node000019" title=" " alt="" coords="2959,401,3033,428"/>
+<area shape="poly" id="edge26_Node000018_Node000019" title=" " alt="" coords="2959,351,2982,389,2977,386,2957,356"/>
+<area shape="rect" id="Node000020" title=" " alt="" coords="2870,401,2936,428"/>
+<area shape="poly" id="edge27_Node000018_Node000020" title=" " alt="" coords="2943,352,2920,390,2918,385,2939,355"/>
+<area shape="rect" id="Node000022" title=" " alt="" coords="1814,157,2016,201"/>
+<area shape="poly" id="edge30_Node000021_Node000022" title=" " alt="" coords="1739,107,1848,151,1843,150,1739,112"/>
+<area shape="rect" id="Node000023" href="$VNCNetwork_8h.html" title="Connects TinyVNC with any Arduino network library that provides the usual Server and Client classes: ..." alt="" coords="2754,249,2993,277"/>
+<area shape="poly" id="edge31_Node000021_Node000023" title=" " alt="" coords="1798,107,2769,246,2763,247,1798,112"/>
+<area shape="rect" id="Node000028" href="$DisplayDriverVNC_8h.html" title=" " alt="" coords="1293,157,1510,201"/>
+<area shape="poly" id="edge41_Node000021_Node000028" title=" " alt="" coords="1659,109,1498,155,1496,150,1654,110"/>
+<area shape="rect" id="Node000029" href="$VNCServer_8h.html" title="The server side of the RFB protocol." alt="" coords="1624,249,1832,277"/>
+<area shape="poly" id="edge70_Node000021_Node000029" title=" " alt="" coords="1720,107,1739,129,1753,156,1757,177,1756,198,1743,237,1740,233,1750,197,1752,177,1748,158,1735,132,1718,112"/>
+<area shape="rect" id="Node000035" href="$TouchDriverVNC_8h.html" title=" " alt="" coords="1534,157,1738,201"/>
+<area shape="poly" id="edge67_Node000021_Node000035" title=" " alt="" coords="1697,108,1666,147,1663,142,1692,111"/>
+<area shape="poly" id="edge38_Node000023_Node000002" title=" " alt="" coords="2751,268,2184,288,1810,305,1432,328,1385,332,1384,326,1432,322,1810,300,2183,283,2756,267"/>
+<area shape="poly" id="edge32_Node000023_Node000004" title=" " alt="" coords="2864,276,2826,327,2789,389,2786,385,2822,323,2860,279"/>
+<area shape="poly" id="edge33_Node000023_Node000008" title=" " alt="" coords="2841,277,2622,355,2460,402,2460,397,2621,350,2836,278"/>
+<area shape="poly" id="edge36_Node000023_Node000017" title=" " alt="" coords="2756,277,2328,325,2327,320,2751,278"/>
+<area shape="poly" id="edge37_Node000023_Node000018" title=" " alt="" coords="2888,275,2928,315,2923,313,2886,280"/>
+<area shape="rect" id="Node000024" title=" " alt="" coords="3088,325,3179,353"/>
+<area shape="poly" id="edge34_Node000023_Node000024" title=" " alt="" coords="2920,275,3076,321,3070,320,2920,280"/>
+<area shape="rect" id="Node000025" title=" " alt="" coords="3204,325,3263,353"/>
+<area shape="poly" id="edge35_Node000023_Node000025" title=" " alt="" coords="2954,275,3062,295,3191,325,3186,325,3061,300,2954,280"/>
+<area shape="rect" id="Node000026" title=" " alt="" coords="3287,325,3454,353"/>
+<area shape="poly" id="edge39_Node000023_Node000026" title=" " alt="" coords="2963,275,3275,323,3269,323,2963,280"/>
+<area shape="rect" id="Node000027" title=" " alt="" coords="3478,325,3592,353"/>
+<area shape="poly" id="edge40_Node000023_Node000027" title=" " alt="" coords="2994,271,3209,291,3466,325,3460,325,3208,297,2994,277"/>
+<area shape="poly" id="edge42_Node000028_Node000012" title=" " alt="" coords="1290,190,1028,217,712,252,442,289,217,325,215,319,441,284,712,247,1028,212,1295,189"/>
+<area shape="poly" id="edge43_Node000028_Node000029" title=" " alt="" coords="1488,199,1664,245,1658,245,1488,205"/>
+<area shape="poly" id="edge65_Node000029_Node000002" title=" " alt="" coords="1655,277,1385,326,1384,321,1649,278"/>
+<area shape="poly" id="edge44_Node000029_Node000004" title=" " alt="" coords="1833,265,2306,285,2536,302,2618,312,2666,322,2692,335,2716,352,2755,390,2750,388,2713,356,2689,340,2665,328,2617,317,2535,307,2306,291,1833,270"/>
+<area shape="poly" id="edge45_Node000029_Node000005" title=" " alt="" coords="1832,261,2043,262,2291,270,2408,278,2508,289,2582,304,2608,313,2624,323,2630,338,2624,354,2607,376,2590,392,2572,403,2553,411,2458,431,2379,446,2274,458,2022,476,1769,486,1585,491,1585,485,1769,481,2021,470,2274,452,2378,440,2457,426,2552,406,2570,399,2587,388,2603,373,2619,351,2624,338,2619,327,2605,317,2581,309,2507,294,2408,283,2291,276,2043,268,1833,266"/>
+<area shape="poly" id="edge46_Node000029_Node000006" title=" " alt="" coords="1725,276,1707,314,1680,354,1638,393,1636,389,1675,351,1702,311,1720,279"/>
+<area shape="poly" id="edge47_Node000029_Node000007" title=" " alt="" coords="1621,274,1444,296,1231,327,1230,322,1443,291,1626,274"/>
+<area shape="poly" id="edge48_Node000029_Node000008" title=" " alt="" coords="1833,266,1985,273,2153,284,2297,301,2347,311,2376,323,2389,336,2398,352,2407,387,2402,384,2393,354,2385,339,2373,327,2346,316,2296,306,2153,290,1984,278,1833,271"/>
+<area shape="poly" id="edge49_Node000029_Node000009" title=" " alt="" coords="1621,269,1396,288,1260,305,1121,327,1120,322,1259,299,1396,283,1626,268"/>
+<area shape="poly" id="edge50_Node000029_Node000010" title=" " alt="" coords="1730,275,1730,312,1724,353,1712,388,1709,384,1719,352,1725,311,1727,279"/>
+<area shape="poly" id="edge51_Node000029_Node000014" title=" " alt="" coords="1626,274,1511,296,1464,310,1434,327,1424,340,1417,355,1409,387,1406,384,1412,353,1419,337,1430,323,1462,305,1510,291,1621,275"/>
+<area shape="poly" id="edge52_Node000029_Node000016" title=" " alt="" coords="1621,274,938,330,937,325,1626,272"/>
+<area shape="poly" id="edge53_Node000029_Node000017" title=" " alt="" coords="1811,275,2094,322,2089,322,1811,280"/>
+<area shape="poly" id="edge54_Node000029_Node000018" title=" " alt="" coords="1833,268,2767,322,2823,329,2818,329,2767,328,1833,273"/>
+<area shape="rect" id="Node000030" href="$PixelEncoder_8h.html" title=" " alt="" coords="1444,325,1666,353"/>
+<area shape="poly" id="edge55_Node000029_Node000030" title=" " alt="" coords="1700,277,1600,321,1599,316,1695,278"/>
+<area shape="rect" id="Node000031" href="$VNCFrameBuffer_8h.html" title=" " alt="" coords="1790,325,2037,353"/>
+<area shape="poly" id="edge59_Node000029_Node000031" title=" " alt="" coords="1762,275,1869,319,1864,319,1761,280"/>
+<area shape="rect" id="Node000034" title=" " alt="" coords="2496,325,2609,353"/>
+<area shape="poly" id="edge66_Node000029_Node000034" title=" " alt="" coords="1832,268,2123,288,2300,303,2476,322,2483,326,2478,325,2476,328,2299,308,2123,293,1833,273"/>
+<area shape="poly" id="edge56_Node000030_Node000005" title=" " alt="" coords="1555,351,1541,463,1537,459,1551,355"/>
+<area shape="poly" id="edge57_Node000030_Node000006" title=" " alt="" coords="1565,351,1591,389,1586,387,1563,356"/>
+<area shape="poly" id="edge58_Node000030_Node000014" title=" " alt="" coords="1531,353,1447,396,1446,391,1526,354"/>
+<area shape="poly" id="edge60_Node000031_Node000005" title=" " alt="" coords="1940,351,1965,366,1987,386,2000,407,1999,419,1993,430,1971,442,1933,452,1821,468,1586,488,1585,483,1820,463,1932,446,1970,437,1989,426,1994,417,1994,408,1983,389,1962,371,1939,356"/>
+<area shape="poly" id="edge62_Node000031_Node000006" title=" " alt="" coords="1858,353,1658,403,1657,398,1853,354"/>
+<area shape="poly" id="edge63_Node000031_Node000010" title=" " alt="" coords="1878,353,1744,400,1743,395,1872,354"/>
+<area shape="rect" id="Node000032" title=" " alt="" coords="1910,401,1979,428"/>
+<area shape="poly" id="edge61_Node000031_Node000032" title=" " alt="" coords="1920,351,1935,387,1931,385,1918,355"/>
+<area shape="rect" id="Node000033" title=" " alt="" coords="1753,401,1885,428"/>
+<area shape="poly" id="edge64_Node000031_Node000033" title=" " alt="" coords="1899,352,1849,393,1847,389,1894,354"/>
+<area shape="poly" id="edge68_Node000035_Node000013" title=" " alt="" coords="1531,200,1522,204,1351,222,1218,229,1084,236,914,252,661,288,450,324,449,319,660,283,913,247,1084,231,1217,224,1351,216,1521,199,1536,199"/>
+<area shape="poly" id="edge69_Node000035_Node000029" title=" " alt="" coords="1661,199,1705,240,1700,238,1660,204"/>
+</map>

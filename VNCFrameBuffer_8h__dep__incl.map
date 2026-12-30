@@ -1,0 +1,19 @@
+<map id="src/TinyVNC/Server/VNCFrameBuffer.h" name="src/TinyVNC/Server/VNCFrameBuffer.h">
+<area shape="rect" id="Node000001" title=" " alt="" coords="330,5,476,50"/>
+<area shape="rect" id="Node000002" href="$VNCServer_8h.html" title="The server side of the RFB protocol." alt="" coords="330,98,476,143"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="404,63,406,99,401,97,402,68"/>
+<area shape="rect" id="Node000003" href="$MaterialDesignInput_8h.html" title="Keyboard and mouse wheel of the VNC viewer for TinyMaterialDesign." alt="" coords="5,191,188,235"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="313,150,171,193,169,188,317,145"/>
+<area shape="rect" id="Node000004" href="$DisplayDriverVNC_8h.html" title=" " alt="" coords="211,191,366,235"/>
+<area shape="poly" id="edge3_Node000002_Node000004" title=" " alt="" coords="366,151,317,192,314,188,362,154"/>
+<area shape="rect" id="Node000005" href="$LCDBoardVNC_8h.html" title=" " alt="" coords="330,283,476,328"/>
+<area shape="poly" id="edge6_Node000002_Node000005" title=" " alt="" coords="405,156,406,284,401,282,401,160"/>
+<area shape="rect" id="Node000007" href="$TouchDriverVNC_8h.html" title=" " alt="" coords="441,191,587,235"/>
+<area shape="poly" id="edge7_Node000002_Node000007" title=" " alt="" coords="442,150,490,190,485,190,441,155"/>
+<area shape="rect" id="Node000008" href="$TinyVNCServer_8h.html" title="Just the VNC server without TinyGPU: the pixels are provided by any other graphics library or by a ca..." alt="" coords="610,199,764,227"/>
+<area shape="poly" id="edge9_Node000002_Node000008" title=" " alt="" coords="486,145,648,198,643,199,485,150"/>
+<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="328,242,378,283,373,283,327,247"/>
+<area shape="rect" id="Node000006" href="$TinyVNC_8h.html" title="VNC (RFB protocol, RFC 6143) for Arduino, drawn with TinyGPU." alt="" coords="347,376,459,404"/>
+<area shape="poly" id="edge5_Node000005_Node000006" title=" " alt="" coords="405,342,405,377,401,374,401,346"/>
+<area shape="poly" id="edge8_Node000007_Node000005" title=" " alt="" coords="478,244,431,285,428,281,473,246"/>
+</map>

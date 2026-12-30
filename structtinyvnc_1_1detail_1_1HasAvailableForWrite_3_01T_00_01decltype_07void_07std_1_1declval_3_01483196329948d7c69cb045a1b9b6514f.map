@@ -1,0 +1,5 @@
+<map id="tinyvnc::detail::HasAvailableForWrite&lt; T, decltype(void(std::declval&lt; T &amp; &gt;().availableForWrite()))&gt;" name="tinyvnc::detail::HasAvailableForWrite&lt; T, decltype(void(std::declval&lt; T &amp; &gt;().availableForWrite()))&gt;">
+<area shape="rect" id="Node000001" title=" " alt="" coords="5,81,253,160"/>
+<area shape="rect" id="Node000002" title=" " alt="" coords="73,5,185,33"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="131,46,131,82,127,80,127,51"/>
+</map>

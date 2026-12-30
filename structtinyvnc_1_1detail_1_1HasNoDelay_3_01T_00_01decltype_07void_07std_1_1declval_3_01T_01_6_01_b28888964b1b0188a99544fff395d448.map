@@ -1,0 +1,5 @@
+<map id="tinyvnc::detail::HasNoDelay&lt; T, decltype(void(std::declval&lt; T &amp; &gt;().setNoDelay(true)))&gt;" name="tinyvnc::detail::HasNoDelay&lt; T, decltype(void(std::declval&lt; T &amp; &gt;().setNoDelay(true)))&gt;">
+<area shape="rect" id="Node000001" title=" " alt="" coords="5,81,216,160"/>
+<area shape="rect" id="Node000002" title=" " alt="" coords="55,5,166,33"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="112,46,113,81,108,80,109,51"/>
+</map>

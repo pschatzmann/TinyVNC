@@ -1,0 +1,7 @@
+<map id="src/TinyVNC/Server/TouchDriverVNC.h" name="src/TinyVNC/Server/TouchDriverVNC.h">
+<area shape="rect" id="Node000001" title=" " alt="" coords="5,5,152,50"/>
+<area shape="rect" id="Node000002" href="$LCDBoardVNC_8h.html" title=" " alt="" coords="5,98,152,143"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="79,63,81,98,76,97,78,68"/>
+<area shape="rect" id="Node000003" href="$TinyVNC_8h.html" title="VNC (RFB protocol, RFC 6143) for Arduino, drawn with TinyGPU." alt="" coords="22,191,135,218"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="80,157,81,191,76,189,77,160"/>
+</map>

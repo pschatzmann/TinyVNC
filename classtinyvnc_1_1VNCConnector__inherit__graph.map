@@ -1,0 +1,5 @@
+<map id="tinyvnc::VNCConnector" name="tinyvnc::VNCConnector">
+<area shape="rect" id="Node000001" title="Establishes the connections of a client." alt="" coords="19,5,190,33"/>
+<area shape="rect" id="Node000002" href="$classtinyvnc_1_1VNCNetworkClient.html" title="The network used by the VNC client: use the client class of the network library of your choice as tem..." alt="" coords="5,81,204,126"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="106,47,107,81,102,79,103,51"/>
+</map>

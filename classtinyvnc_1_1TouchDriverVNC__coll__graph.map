@@ -1,0 +1,7 @@
+<map id="tinyvnc::TouchDriverVNC" name="tinyvnc::TouchDriverVNC">
+<area shape="rect" id="Node000001" title="TinyGPU touch driver: the left mouse button of the viewer is the finger." alt="" coords="90,81,273,109"/>
+<area shape="rect" id="Node000002" title=" " alt="" coords="5,5,161,33"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="114,40,167,80,162,81,112,45"/>
+<area shape="rect" id="Node000003" href="$classtinyvnc_1_1VNCEventHandler.html" title="Receives the input of the viewers: see VNCServer::addHandler()." alt="" coords="185,5,378,33"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="254,42,201,83,198,78,249,43"/>
+</map>

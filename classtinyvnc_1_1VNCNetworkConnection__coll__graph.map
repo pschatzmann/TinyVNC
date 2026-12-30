@@ -1,0 +1,5 @@
+<map id="tinyvnc::VNCNetworkConnection&lt; ClientT &gt;" name="tinyvnc::VNCNetworkConnection&lt; ClientT &gt;">
+<area shape="rect" id="Node000001" title="VNCConnection for an Arduino Client class (WiFiClient, EthernetClient, ...)" alt="" coords="5,81,239,126"/>
+<area shape="rect" id="Node000002" href="$classtinyvnc_1_1VNCConnection.html" title="A TCP connection." alt="" coords="33,5,211,33"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="124,47,124,81,120,79,120,51"/>
+</map>

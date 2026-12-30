@@ -1,0 +1,12 @@
+<map id="src/TinyVNC/Server/PixelEncoder.h" name="src/TinyVNC/Server/PixelEncoder.h">
+<area shape="rect" id="Node000001" title=" " alt="" coords="5,5,152,50"/>
+<area shape="rect" id="Node000002" title=" " alt="" coords="35,174,106,201"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="58,53,46,74,34,99,33,115,36,131,52,161,47,162,31,132,27,115,29,97,41,71,60,48"/>
+<area shape="rect" id="Node000003" title=" " alt="" coords="43,98,114,126"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="79,48,81,83,76,82,78,53"/>
+<area shape="rect" id="Node000004" href="$RFB_8h.html" title="Constants and basic types of the RFB protocol (RFC 6143)." alt="" coords="138,98,320,126"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="119,48,194,89,190,92,118,53"/>
+<area shape="poly" id="edge5_Node000004_Node000002" title=" " alt="" coords="203,126,113,169,111,164,198,126"/>
+<area shape="rect" id="Node000005" title=" " alt="" coords="192,174,266,201"/>
+<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="231,124,231,159,227,157,227,128"/>
+</map>

@@ -1,0 +1,5 @@
+<map id="Graphical Class Hierarchy" name="Graphical Class Hierarchy">
+<area shape="rect" id="Node000000" href="$classtinyvnc_1_1VNCConnector.html" title="Establishes the connections of a client." alt="" coords="5,14,177,42"/>
+<area shape="rect" id="Node000001" href="$classtinyvnc_1_1VNCNetworkClient.html" title="The network used by the VNC client: use the client class of the network library of your choice as tem..." alt="" coords="225,5,423,50"/>
+<area shape="poly" id="edge20_Node000000_Node000001" title=" " alt="" coords="192,25,227,27,221,28,192,30"/>
+</map>
