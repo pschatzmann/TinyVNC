@@ -1,5 +1,5 @@
 var searchData=
 [
-  ['materialdesigninput_2eh_0',['MaterialDesignInput.h',['../MaterialDesignInput_8h.html',1,'']]],
-  ['memory_2emd_1',['memory.md',['../memory_8md.html',1,'']]]
+  ['lcdboardvnc_2eh_0',['LCDBoardVNC.h',['../LCDBoardVNC_8h.html',1,'']]],
+  ['logging_2emd_1',['logging.md',['../logging_8md.html',1,'']]]
 ];

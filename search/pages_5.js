@@ -1,4 +1,4 @@
 var searchData=
 [
-  ['memory_0',['Memory',['../md_docs_2memory.html',1,'']]]
+  ['for_20your_20microcontroller_20without_20a_20display_0',['A GUI for Your Microcontroller - Without a Display',['../md_docs_2blog.html',1,'']]]
 ];

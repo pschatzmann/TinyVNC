@@ -1,4 +1,4 @@
 var searchData=
 [
-  ['logging_0',['Logging',['../md_docs_2logging.html',1,'']]]
+  ['examples_0',['Examples',['../md_docs_2examples.html',1,'']]]
 ];

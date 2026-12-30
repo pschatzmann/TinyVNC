@@ -73,8 +73,8 @@ $(function() {
   <div class="headertitle"><div class="title">Memory</div></div>
 </div><!--header-->
 <div class="contents">
-<div class="textblock"><p><a class="anchor" id="autotoc_md7"></a> The server needs a copy of the screen: width x height x 2 bytes, e.g. 150 kB for 320x240. It is allocated in small strips, in PSRAM if available. The application usually needs its own buffer of the same size, so PSRAM is recommended for bigger screens: activate it in the Arduino IDE with Tools -&gt; PSRAM.</p>
-<h1><a class="anchor" id="autotoc_md8"></a>
+<div class="textblock"><p><a class="anchor" id="autotoc_md20"></a> The server needs a copy of the screen: width x height x 2 bytes, e.g. 150 kB for 320x240. It is allocated in small strips, in PSRAM if available. The application usually needs its own buffer of the same size, so PSRAM is recommended for bigger screens: activate it in the Arduino IDE with Tools -&gt; PSRAM.</p>
+<h1><a class="anchor" id="autotoc_md21"></a>
 ESP32 without PSRAM</h1>
 <p>After WiFi was started, about 170 kB are left, and the biggest block has 108 kB (measured on an ESP32-D0WD with core 4.0.0). The server and the application share this:</p>
 <table class="markdownTable">
@@ -92,10 +92,10 @@ ESP32 without PSRAM</h1>
 <div class="fragment"><div class="line">[WARN] VNC: only 15584 bytes of memory left (max block 6132): use PSRAM or a smaller screen</div>
 <div class="line">[ERROR] not enough memory for a surface: 16640 bytes</div>
 </div><!-- fragment --><p>The second one is from TinyGPU, which always logs with <code>printf()</code>.</p>
-<h1><a class="anchor" id="autotoc_md9"></a>
+<h1><a class="anchor" id="autotoc_md22"></a>
 Without a Copy of the Screen</h1>
 <p>The server can do without the copy if you provide the pixels with a callback: see <a class="el" href="md_docs_2other-graphics.html">VNC Server without TinyGPU</a>.</p>
-<h1><a class="anchor" id="autotoc_md10"></a>
+<h1><a class="anchor" id="autotoc_md23"></a>
 Client</h1>
 <p>The client writes directly to the display and needs no copy of the screen, just a buffer for 16 lines. </p>
 </div></div><!-- contents -->

@@ -1,4 +1,4 @@
 var searchData=
 [
-  ['desktop_0',['Building on the Desktop',['../md_docs_2desktop.html',1,'']]]
+  ['client_0',['VNC Client',['../md_docs_2client.html',1,'']]]
 ];

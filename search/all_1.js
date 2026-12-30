@@ -7,10 +7,12 @@ var searchData=
   ['bell_4',['bell',['../classtinyvnc_1_1VNCServer.html#a1ac2af1de85da5e2b2a61a3b94959bd5',1,'tinyvnc::VNCServer']]],
   ['bigendian_5',['bigEndian',['../structtinyvnc_1_1RFBPixelFormat.html#ac72e316eb0c70ebf303523a2b536c3ef',1,'tinyvnc::RFBPixelFormat']]],
   ['bitsperpixel_6',['bitsPerPixel',['../structtinyvnc_1_1RFBPixelFormat.html#a819bc244f86115c5f14f66031073036c',1,'tinyvnc::RFBPixelFormat']]],
-  ['bluemax_7',['blueMax',['../structtinyvnc_1_1RFBPixelFormat.html#adfe0be3d736d0701f4a9ac2e138c9a58',1,'tinyvnc::RFBPixelFormat']]],
-  ['blueshift_8',['blueShift',['../structtinyvnc_1_1RFBPixelFormat.html#a0794780b6b9040b5fe21025d70b117ff',1,'tinyvnc::RFBPixelFormat']]],
-  ['building_20on_20the_20desktop_9',['Building on the Desktop',['../md_docs_2desktop.html',1,'']]],
-  ['buttons_10',['buttons',['../structtinyvnc_1_1VNCPointerEvent.html#a38440b213fa5b6cb5bbea0dec9bf1c74',1,'tinyvnc::VNCPointerEvent']]],
-  ['byte_20order_11',['Byte Order',['../md_docs_2other-graphics.html#autotoc_md15',1,'']]],
-  ['bytesperpixel_12',['bytesperpixel',['../structtinyvnc_1_1RFBPixelFormat.html#a79c82ad2293cf26a2c3134a80ffc3b21',1,'tinyvnc::RFBPixelFormat::bytesPerPixel()'],['../classtinyvnc_1_1PixelEncoder.html#a4f356bcbc2655137e915ace668499f65',1,'tinyvnc::PixelEncoder::bytesPerPixel()']]]
+  ['blog_2emd_7',['blog.md',['../blog_8md.html',1,'']]],
+  ['bluemax_8',['blueMax',['../structtinyvnc_1_1RFBPixelFormat.html#adfe0be3d736d0701f4a9ac2e138c9a58',1,'tinyvnc::RFBPixelFormat']]],
+  ['blueshift_9',['blueShift',['../structtinyvnc_1_1RFBPixelFormat.html#a0794780b6b9040b5fe21025d70b117ff',1,'tinyvnc::RFBPixelFormat']]],
+  ['building_20on_20the_20desktop_10',['Building on the Desktop',['../md_docs_2desktop.html',1,'']]],
+  ['buttons_11',['buttons',['../structtinyvnc_1_1VNCPointerEvent.html#a38440b213fa5b6cb5bbea0dec9bf1c74',1,'tinyvnc::VNCPointerEvent']]],
+  ['buttons_20leds_20and_20the_20serial_20monitor_12',['Buttons, LEDs and the Serial Monitor',['../md_docs_2blog.html#autotoc_md5',1,'']]],
+  ['byte_20order_13',['Byte Order',['../md_docs_2other-graphics.html#autotoc_md28',1,'']]],
+  ['bytesperpixel_14',['bytesperpixel',['../structtinyvnc_1_1RFBPixelFormat.html#a79c82ad2293cf26a2c3134a80ffc3b21',1,'tinyvnc::RFBPixelFormat::bytesPerPixel()'],['../classtinyvnc_1_1PixelEncoder.html#a4f356bcbc2655137e915ace668499f65',1,'tinyvnc::PixelEncoder::bytesPerPixel()']]]
 ];

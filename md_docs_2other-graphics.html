@@ -73,7 +73,7 @@ $(function() {
   <div class="headertitle"><div class="title">VNC Server without TinyGPU</div></div>
 </div><!--header-->
 <div class="contents">
-<div class="textblock"><p><a class="anchor" id="autotoc_md12"></a> The server itself does not need TinyGPU: include <code><a class="el" href="TinyVNCServer_8h.html" title="Just the VNC server without TinyGPU: the pixels are provided by any other graphics library or by a ca...">TinyVNCServer.h</a></code> instead of <code><a class="el" href="TinyVNC_8h.html" title="VNC (RFB protocol, RFC 6143) for Arduino, drawn with TinyGPU.">TinyVNC.h</a></code> and use the class <code>VNCServer</code>. There are two ways to provide the pixels (RGB565):</p>
+<div class="textblock"><p><a class="anchor" id="autotoc_md25"></a> The server itself does not need TinyGPU: include <code><a class="el" href="TinyVNCServer_8h.html" title="Just the VNC server without TinyGPU: the pixels are provided by any other graphics library or by a ca...">TinyVNCServer.h</a></code> instead of <code><a class="el" href="TinyVNC_8h.html" title="VNC (RFB protocol, RFC 6143) for Arduino, drawn with TinyGPU.">TinyVNC.h</a></code> and use the class <code>VNCServer</code>. There are two ways to provide the pixels (RGB565):</p>
 <table class="markdownTable">
 <tr class="markdownTableHead">
 <th class="markdownTableHeadNone"></th><th class="markdownTableHeadNone"><code>write()</code>   </th><th class="markdownTableHeadNone"><code>setPixelSource()</code>    </th></tr>
@@ -87,7 +87,7 @@ $(function() {
 <td class="markdownTableBodyNone">Suited for   </td><td class="markdownTableBodyNone">LVGL, Adafruit GFX, sprites, camera   </td><td class="markdownTableBodyNone">screens you have in memory anyway, calculated content   </td></tr>
 </table>
 <p>In both cases call <code>server.loop()</code> frequently, from the same task that draws.</p>
-<h1><a class="anchor" id="autotoc_md13"></a>
+<h1><a class="anchor" id="autotoc_md26"></a>
 Writing Pixels</h1>
 <div class="fragment"><div class="line"> ++</div>
 <div class="line"><span class="preprocessor">#include &lt;WiFi.h&gt;</span></div>
@@ -110,7 +110,7 @@ Writing Pixels</h1>
 <div class="line">               lv_area_get_width(area), lv_area_get_height(area));</div>
 <div class="line">  lv_display_flush_ready(display);</div>
 <div class="line">}</div>
-</div><!-- fragment --><h1><a class="anchor" id="autotoc_md14"></a>
+</div><!-- fragment --><h1><a class="anchor" id="autotoc_md27"></a>
 Providing Pixels with a Callback</h1>
 <div class="fragment"><div class="line"> ++</div>
 <div class="line"><span class="keywordtype">void</span> readPixels(<span class="keywordtype">size_t</span> x, <span class="keywordtype">size_t</span> y, <span class="keywordtype">size_t</span> w, <span class="keywordtype">size_t</span> h, uint16_t* out) {</div>
@@ -128,14 +128,14 @@ Providing Pixels with a Callback</h1>
 <li>Call <code>server.resize()</code> before you change the size of the source.</li>
 </ul>
 <p>See the example <a href="https://github.com/pschatzmann/TinyVNC/blob/main/examples/vnc-server-callback/vnc-server-callback.ino">vnc-server-callback</a>.</p>
-<h1><a class="anchor" id="autotoc_md15"></a>
+<h1><a class="anchor" id="autotoc_md28"></a>
 Byte Order</h1>
 <p>Both methods expect regular <code>uint16_t</code> values with red in the highest bits. Buffers which are prepared for SPI displays have the high byte first: use <code>VNCPixelOrder::kBigEndian</code> for them, e.g. for the pictures of the ESP32 camera, TFT_eSPI sprites or TinyGPU.</p>
 <div class="fragment"><div class="line"> ++</div>
 <div class="line">server.write(pixels, x, y, w, h, VNCPixelOrder::kBigEndian);</div>
 <div class="line">server.setPixelSource(readPixels, VNCPixelOrder::kBigEndian);</div>
 </div><!-- fragment --><p>If the pixels are part of a bigger buffer, add the number of pixels per line as last parameter of <code>write()</code>.</p>
-<h1><a class="anchor" id="autotoc_md16"></a>
+<h1><a class="anchor" id="autotoc_md29"></a>
 Input</h1>
 <p><code>server.onPointer</code>, <code>server.onKey</code> and <code>server.onClipboard</code> report what the user does in the viewer:</p>
 <div class="fragment"><div class="line"> ++</div>

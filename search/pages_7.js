@@ -1,4 +1,4 @@
 var searchData=
 [
-  ['on_20the_20desktop_0',['Building on the Desktop',['../md_docs_2desktop.html',1,'']]]
+  ['logging_0',['Logging',['../md_docs_2logging.html',1,'']]]
 ];
